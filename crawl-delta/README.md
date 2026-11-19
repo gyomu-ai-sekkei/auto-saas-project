@@ -2,7 +2,9 @@
 
 Compare two comparable crawl CSV exports, review the evidence, and keep an HTML or JSON change report.
 
-**[Try the free worked example](https://crawl-delta-lab-20261018.feyreed64.chatgpt.site/?example=release-check#results)** · **[Get the same offline toolkit for $0+](https://gyomuuser.gumroad.com/l/vyxxt)**
+**[Download the free ZIP — no checkout](https://crawl-delta-lab-20261018.takahiro0328k.chatgpt.site/assets/crawl-delta-free-evaluation.zip)** · **[Watch the 18-second walkthrough and inspect its sample files](https://crawl-delta-lab-20261018.takahiro0328k.chatgpt.site/assets/crawl-delta-local-review)**
+
+The direct download requires no account or payment. It is the same 11,050-byte toolkit offered through [optional Gumroad checkout](https://gyomuuser.gumroad.com/l/vyxxt), where $0 is the minimum and $9 is suggested once; paying adds no features. You can also [try the browser tool](https://crawl-delta-lab-20261018.takahiro0328k.chatgpt.site/#workspace). The walkthrough is an illustrated fictional example, not a screen recording or customer result.
 
 This repository contains fictional CSVs, an actual generated JSON report, and a reproducible review workflow for technical SEOs and small agencies. It is published by the maker of Crawl Delta.
 
