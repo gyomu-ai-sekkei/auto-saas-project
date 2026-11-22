@@ -62,6 +62,12 @@ There is no separate `new_issue` record for the added page's missing description
 
 A later status of 0/unknown needs a different conclusion: retain the earlier check as **Cannot re-evaluate**, not fixed. See the [separate one-URL unknown-status example](https://crawl-delta-lab-20261018.takahiro0328k.chatgpt.site/assets/crawl-delta-unknown-status.html); do not merge its three records with this fixture's five.
 
+## Manual redirect review after a status change
+
+A supplied final status of 200 can still differ from a declared destination or coexist with conflicting mapping entries. [Inspect three fictional manual-review cases and download the blank private note](https://crawl-delta-lab-20261018.takahiro0328k.chatgpt.site/assets/crawl-delta-redirect-review).
+
+The saved examples were evaluated on November 14, 2026 and published on November 23. They are separate normalized fixtures, not untouched native exports, new comparison-core results, live checks or customer outcomes. Automated redirect-target checking is not a feature of the browser comparator. Keep real mappings and completed notes private; describe general recurring work only in the public form below.
+
 ## What still needs manual work?
 
 If the note leaves a recurring task unresolved, [describe the general workflow, current workaround and missing outcome](https://github.com/gyomu-ai-sekkei/auto-saas-project/issues/new?template=crawl-delta-workflow.yml). Say whether you used your own CSVs or only read an example, and how often the task repeats. It is fine to say the free tool is sufficient.
