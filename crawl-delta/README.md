@@ -60,6 +60,20 @@ The tool's separate built-in worked example contains four URLs per export and se
 
 CSV contents and report labels stay in the tool's browser tab. The tool does not crawl live sites, measure rankings or compare every content edit. Hosting services may process ordinary page-access logs. Automated and DOM-simulation checks have passed; real-browser file-picker behavior and every native crawler export have not been independently verified.
 
+### Automated exports: check the file format first
+
+Screaming Frog's MCP is a paid-licence feature. For an existing workflow, its [official MCP guide](https://www.screamingfrog.co.uk/seo-spider/user-guide/configuration/#mcp-server) distinguishes bulk exports that support CSV or NDJSON from the SEO-element URL export that produces NDJSON.
+
+Before choosing files in Crawl Delta:
+
+1. Use the completed data file. A job receipt or metadata response containing one sample row does not establish that you have all exported rows.
+2. Check the contents, not only the filename: NDJSON, an output JSON report and export-job metadata are not the before/after CSV inputs. Renaming a file to `.csv` does not convert it.
+3. Check the English headers, UTF-8 comma-separated format and file limits listed above. Keep comparable scope/settings and retain the source export dates. A documented export option alone does not establish native compatibility.
+
+Crawl Delta accepts compatible CSV files; it has no comparison API or MCP endpoint. Untouched native-export and real-browser compatibility remain unverified.
+
+If preparing compatible inputs still repeats, [describe the format, current workaround and missing outcome](#tell-us-which-repeated-reporting-step-is-hard). General workflows only; keep files and client information private.
+
 ## Tell us which repeated reporting step is hard
 
 [Open the public workflow-feedback form](https://github.com/gyomu-ai-sekkei/auto-saas-project/issues/new?template=crawl-delta-workflow.yml). A GitHub account is needed to post an issue; reading these examples and trying the browser tool requires no account.
