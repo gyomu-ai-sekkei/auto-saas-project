@@ -68,6 +68,26 @@ A supplied final status of 200 can still differ from a declared destination or c
 
 The saved examples were evaluated on November 14, 2026 and published on November 23. They are separate normalized fixtures, not untouched native exports, new comparison-core results, live checks or customer outcomes. Automated redirect-target checking is not a feature of the browser comparator. Keep real mappings and completed notes private; describe general recurring work only in the public form below.
 
+## Reuse live-check evidence before adding another collector
+
+If your existing workflow uses a live-link checker, reuse its evidence for the next review step. For example, [lychee's published v0.24.2 documentation](https://github.com/lycheeverse/lychee/blob/lychee-v0.24.2/README.md) describes JSON output and redirect handling; lychee is available under MIT or Apache-2.0. Software availability does not establish zero infrastructure or operating cost.
+
+The version's [JSON formatter example](https://github.com/lycheeverse/lychee/blob/lychee-v0.24.2/lychee-bin/src/formatters/stats/json.rs) includes a `redirect_map`, with an `origin` and ordered `redirects` containing each hop's `url` and `code`. This is an example in the published source, not a live check performed for this guide.
+
+| Remaining task | Evidence to retain |
+| --- | --- |
+| Collect the live HTTP result and redirect path | Original requested URL, observed status/path, checker version, options, check date and any failed or missing checks |
+| Decide whether the destination is intended | A separately approved expected destination, the observed destination, and an explicit comparison rule/verdict |
+| Compare two saved crawl exports | Comparable before/after CSVs and the existing Crawl Delta HTML/JSON report; retain its unevaluated fields |
+
+In the reviewed [client implementation](https://github.com/lycheeverse/lychee/blob/lychee-v0.24.2/lychee-lib/src/client.rs), `--remap` changes the URI **before** it is checked. It does not establish that the original URL redirects to that replacement. `--max-redirects` limits following redirects; it does not supply your intended destination. Preserve the original request and any remap configuration so these cannot be confused.
+
+Keep the approved mapping and completed review private. A successful HTTP status or a recorded redirect chain does not establish business intent. If destination evidence is missing, leave the verdict unknown; do not infer a successful target match.
+
+A lychee JSON report is separate live-check evidence, not a before/after CSV input for Crawl Delta. Renaming it to `.csv` does not convert it. No lychee-to-Crawl Delta adapter or end-to-end native-export compatibility is established here.
+
+Source review: December 17, 2026, pinned to v0.24.2. No installation, live network check or end-to-end CLI run was performed for this note. The existing manual note and browser comparator gain no new automated checking feature.
+
 ## What still needs manual work?
 
 If the note leaves a recurring task unresolved, [describe the general workflow, current workaround and missing outcome](https://github.com/gyomu-ai-sekkei/auto-saas-project/issues/new?template=crawl-delta-workflow.yml). Say whether you used your own CSVs or only read an example, and how often the task repeats. It is fine to say the free tool is sufficient.
