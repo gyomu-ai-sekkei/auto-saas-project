@@ -88,6 +88,28 @@ A lychee JSON report is separate live-check evidence, not a before/after CSV inp
 
 Source review: December 17, 2026, pinned to v0.24.2. No installation, live network check or end-to-end CLI run was performed for this note. The existing manual note and browser comparator gain no new automated checking feature.
 
+## Keep HTTP-only and browser-navigation evidence separate
+
+[Google Search's redirect guidance](https://developers.google.com/search/docs/crawling-indexing/301-redirects) distinguishes HTTP redirects from JavaScript location redirects, which need rendering, and notes that rendering may fail. An HTTP-only redirect path is not proof of browser navigation or Google processing.
+
+If an acceptance check depends on browser navigation, keep that as a separate required check. [Chrome's Network reference](https://developer.chrome.com/docs/devtools/network/reference#preserve-log) documents **Preserve log** to retain requests across page loads. Record the destination actually observed in an existing authorized browser when that check is needed; this guide does not perform it.
+
+Add these fields to your own private note:
+
+```text
+Evidence mode: [HTTP-only / browser observation / unknown]
+Tool/version, settings and check date: [private reference / unknown]
+Observed HTTP path: [private reference / not checked]
+Browser-observed destination: [private reference / not checked]
+Expected destination and comparison rule: [approved private reference / unknown]
+Required checks still missing: [list / unknown]
+Verdict: [checked with evidence / not checked / unknown]
+```
+
+Chrome documents a [sanitized HAR export](https://developer.chrome.com/docs/devtools/network/reference#save-as-har) that omits selected sensitive headers. Do not treat that label as permission to share a capture: keep project URLs, captures and completed notes in your approved private workspace, and never put HAR files or client data into the public workflow form. No HAR upload or browser check is required to read this guide or use the offline comparator.
+
+Documentation review: December 21, 2026. This is a manual checklist, not a browser test or customer outcome. It does not establish Google rendering/indexing or an intended-target match, and adds no automated feature.
+
 ## What still needs manual work?
 
 If the note leaves a recurring task unresolved, [describe the general workflow, current workaround and missing outcome](https://github.com/gyomu-ai-sekkei/auto-saas-project/issues/new?template=crawl-delta-workflow.yml). Say whether you used your own CSVs or only read an example, and how often the task repeats. It is fine to say the free tool is sufficient.
