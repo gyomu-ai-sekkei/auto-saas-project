@@ -8,6 +8,8 @@
 
 Optional [Gumroad checkout](https://gyomuuser.gumroad.com/l/vyxxt): $0 minimum, $9 suggested one-time. Paying adds no features. No subscription; 30-day refund for paid orders.
 
+[Separate HTTP and browser evidence in your handoff](crawl-delta/HANDOFF.md#keep-http-only-and-browser-navigation-evidence-separate). Keep unperformed checks unknown. This is a manual review note; keep completed notes and client data private.
+
 [Describe a recurring crawl-review task](https://github.com/gyomu-ai-sekkei/auto-saas-project/issues/new?template=crawl-delta-workflow.yml). GitHub sign-in required; general workflows only, no client files, URLs or personal information.
 
 This documentation does not change the existing prototype page or publish the comparison tool's software source. Examples use fictional data; no customer outcomes are claimed.
