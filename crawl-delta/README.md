@@ -8,6 +8,25 @@ The direct download requires no account or payment. It is the same 11,050-byte t
 
 This repository contains fictional CSVs, an actual generated JSON report, and a reproducible review workflow for technical SEOs and small agencies. It is published by the maker of Crawl Delta.
 
+
+## For a general CSV diff
+
+For general row or value changes, assess these existing open-source projects first:
+
+| Project | Documented fit | Setup and license |
+| --- | --- | --- |
+| [csv-diff](https://github.com/simonw/csv-diff/blob/main/README.md) | Compares CSV, TSV or JSON with a chosen unique key; provides a readable summary or JSON. Its README says added or removed columns are excluded from per-row value-change calculations. | Python package; Apache License 2.0. |
+| [daff](https://github.com/paulfitz/daff/blob/master/README.md) | Compares versions of a table, with key/order controls and CSV or HTML output; it separately documents patch and merge operations. | Python and other language packages; MIT License. |
+
+These are documentation-based options, not a benchmark or an endorsement. Their READMEs and declared licenses were reviewed on 2026-12-28. We did not install or run them or verify your crawler's untouched exports. An open-source license does not remove setup, dependency review, infrastructure or support effort.
+
+Crawl Delta's existing free toolkit focuses on inventory/status changes and selected metadata checks for its supported crawl CSVs, with explicit unevaluated counts. Check the [exact input requirements](#bring-your-own-exports) first: comma-separated UTF-8, English headers, up to 2 MiB and 10,000 data rows per file. It is not a general diff of every content edit.
+
+A file difference alone does not verify browser-dependent redirects or search-engine processing. Use the [manual handoff note](HANDOFF.md) to keep unobserved checks explicit and completed notes private.
+
+If a step still repeats after your current tools or a free workaround, [share the general step, frequency, workaround and remaining outcome](https://github.com/gyomu-ai-sekkei/auto-saas-project/issues/new?template=crawl-delta-workflow.yml). GitHub sign-in is required and the issue is public. Do not submit CSVs, HAR captures, completed notes, client URLs or personal information. This is not a custom-support or future-feature commitment.
+
+
 ## See the workflow
 
 [Watch the 16-second illustrated release check](https://crawl-delta-lab-20261018.feyreed64.chatgpt.site/assets/crawl-delta-404-to-200-en.mp4): the fictional `/about` page changes from HTTP 404 to 200, then the reviewer saves a portable report. This is an illustration, not a screen recording or customer result.
