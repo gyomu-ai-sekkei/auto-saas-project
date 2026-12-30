@@ -33,6 +33,21 @@ Sharing decision: [share with stated caveats / hold for a check / not reviewed]
 Reason and unresolved observations: [write explicitly]
 ```
 
+## Keep row identity and preparation decisions explicit
+
+For general CSV work, choosing a row key, handling duplicates and preparing the deliverable can remain separate manual steps. Add this block to your private note before accepting a comparison:
+
+```text
+Row key field(s) and matching rule: [documented rule / unknown]
+Duplicate keys or incomplete rows: [checked with evidence / not checked]
+Preparation or normalization applied: [none / private record / unknown]
+Required deliverable and remaining step: [format and next task / unknown]
+```
+
+For Crawl Delta, the existing [input requirements](README.md#bring-your-own-exports) use `Address` as the row identity: URLs match exactly after surrounding whitespace is stripped, and duplicate URLs or malformed rows are rejected. Do not lowercase URLs, merge duplicates or discard incomplete rows merely to make two reports agree. If a different key or preparation rule is needed, keep that as a separate, explicit step; it is not an added comparator feature.
+
+These are manual note fields, not a validator, a reproduced third-party bug fix or proof of native-export compatibility. Keep source rows, preparation records and completed notes private. Use the [existing public workflow form](https://github.com/gyomu-ai-sekkei/auto-saas-project/issues/new?template=crawl-delta-workflow.yml) only for the general repeated step, frequency, workaround and remaining outcome; GitHub sign-in is required.
+
 ## Filled context: the existing fictional example
 
 This section uses the repository's [before CSV](examples/before.csv), [after CSV](examples/after.csv) and actual generated [JSON report](examples/sample-report.json). [Inspect the rendered HTML](https://crawl-delta-lab-20261018.takahiro0328k.chatgpt.site/examples/sample-report.html).
